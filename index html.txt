@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasumai Madurai</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f9f4;
+            color: #333;
+        }
+
+        header {
+            background: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        nav {
+            background: #1b5e20;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #2e7d32;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌿 Pasumai Madurai</h1>
+    <p>Working Together for a Cleaner, Greener Madurai</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#mission">Mission</a>
+    <a href="#volunteer">Volunteer</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <div class="card">
+        <h2>About Us</h2>
+        <p>
+            Pasumai Madurai is a volunteer-driven environmental initiative dedicated
+            to keeping Madurai clean, green, and sustainable through cleanup drives,
+            awareness campaigns, tree plantation programs, and community participation.
+        </p>
+    </div>
+</section>
+
+<section id="mission">
+    <div class="card">
+        <h2>Our Mission</h2>
+        <ul>
+            <li>Conduct public cleanup drives.</li>
+            <li>Create environmental awareness.</li>
+            <li>Promote waste reduction and recycling.</li>
+            <li>Support tree plantation activities.</li>
+            <li>Encourage community participation.</li>
+        </ul>
+    </div>
+</section>
+
+<section id="volunteer">
+    <div class="card">
+        <h2>Become a Volunteer</h2>
+        <p>
+            Join us in making Madurai a cleaner and greener city.
+        </p>
+        <a class="btn" href="mailto:pasumaimadurai@gmail.com">Join Us</a>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="card">
+        <h2>Contact Us</h2>
+        <p>Instagram: @pasumai_madurai</p>
+        <p>Phone: +91 96297 33086</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Pasumai Madurai. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
