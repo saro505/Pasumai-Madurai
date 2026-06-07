@@ -1,128 +1,222 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pasumai Madurai</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background: #f4f9f4;
-            color: #333;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pasumai Madurai - Complaint Portal</title>
 
-        header {
-            background: #2e7d32;
-            color: white;
-            text-align: center;
-            padding: 40px 20px;
-        }
+<style>
+body{
+font-family:Arial,sans-serif;
+margin:0;
+background:#f4f7f4;
+}
 
-        nav {
-            background: #1b5e20;
-            text-align: center;
-            padding: 12px;
-        }
+header{
+background:#2e7d32;
+color:white;
+padding:30px;
+text-align:center;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: bold;
-        }
+.stats{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+padding:20px;
+}
 
-        section {
-            padding: 40px 20px;
-            max-width: 1000px;
-            margin: auto;
-        }
+.card{
+background:white;
+padding:20px;
+width:220px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
 
-        .card {
-            background: white;
-            padding: 20px;
-            margin-top: 20px;
-            border-radius: 10px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-        }
+.card h2{
+color:#2e7d32;
+margin:0;
+}
 
-        footer {
-            background: #1b5e20;
-            color: white;
-            text-align: center;
-            padding: 15px;
-        }
+.container{
+max-width:1000px;
+margin:auto;
+padding:20px;
+}
 
-        .btn {
-            display: inline-block;
-            background: #2e7d32;
-            color: white;
-            padding: 12px 20px;
-            text-decoration: none;
-            border-radius: 5px;
-            margin-top: 15px;
-        }
-    </style>
+.form-box{
+background:white;
+padding:25px;
+margin-bottom:30px;
+border-radius:10px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+h3{
+color:#2e7d32;
+}
+
+input, textarea, select{
+width:100%;
+padding:12px;
+margin-top:5px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:5px;
+box-sizing:border-box;
+}
+
+button{
+background:#2e7d32;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:5px;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover{
+background:#1b5e20;
+}
+
+footer{
+background:#1b5e20;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+
+.note{
+font-size:14px;
+color:#666;
+}
+</style>
 </head>
+
 <body>
 
 <header>
-    <h1>🌿 Pasumai Madurai</h1>
-    <p>Working Together for a Cleaner, Greener Madurai</p>
+<h1>🌿 Pasumai Madurai</h1>
+<p>Public Complaint & Volunteer Portal</p>
 </header>
 
-<nav>
-    <a href="#about">About</a>
-    <a href="#mission">Mission</a>
-    <a href="#volunteer">Volunteer</a>
-    <a href="#contact">Contact</a>
-</nav>
+<div class="stats">
 
-<section id="about">
-    <div class="card">
-        <h2>About Us</h2>
-        <p>
-            Pasumai Madurai is a volunteer-driven environmental initiative dedicated
-            to keeping Madurai clean, green, and sustainable through cleanup drives,
-            awareness campaigns, tree plantation programs, and community participation.
-        </p>
-    </div>
-</section>
+<div class="card">
+<h2>125</h2>
+<p>Complaints Raised</p>
+</div>
 
-<section id="mission">
-    <div class="card">
-        <h2>Our Mission</h2>
-        <ul>
-            <li>Conduct public cleanup drives.</li>
-            <li>Create environmental awareness.</li>
-            <li>Promote waste reduction and recycling.</li>
-            <li>Support tree plantation activities.</li>
-            <li>Encourage community participation.</li>
-        </ul>
-    </div>
-</section>
+<div class="card">
+<h2>87</h2>
+<p>Complaints Resolved</p>
+</div>
 
-<section id="volunteer">
-    <div class="card">
-        <h2>Become a Volunteer</h2>
-        <p>
-            Join us in making Madurai a cleaner and greener city.
-        </p>
-        <a class="btn" href="mailto:pasumaimadurai@gmail.com">Join Us</a>
-    </div>
-</section>
+<div class="card">
+<h2>38</h2>
+<p>In Progress</p>
+</div>
 
-<section id="contact">
-    <div class="card">
-        <h2>Contact Us</h2>
-        <p>Instagram: @pasumai_madurai</p>
-        <p>Phone: +91 96297 33086</p>
-    </div>
-</section>
+</div>
+
+<div class="container">
+
+<div class="form-box">
+<h3>📢 Raise a Complaint</h3>
+
+<label>Upload Photo</label>
+<input type="file">
+
+<label>Complaint Title</label>
+<input type="text" placeholder="Enter title">
+
+<label>Complaint Description</label>
+<textarea rows="4" placeholder="Describe the issue"></textarea>
+
+<label>Location</label>
+<input type="text" placeholder="Location of issue">
+
+<label>Complaint Type</label>
+<select>
+<option>Garbage Dump</option>
+<option>Plastic Waste</option>
+<option>Sewage Issue</option>
+<option>Water Pollution</option>
+<option>Tree Cutting</option>
+<option>Illegal Dumping</option>
+<option>Other</option>
+</select>
+
+<label>Priority</label>
+<select>
+<option>Very Soon (Urgent)</option>
+<option>Soon</option>
+<option>Normal</option>
+<option>Low</option>
+</select>
+
+<label>Status</label>
+<select>
+<option>New Complaint</option>
+<option>In Progress</option>
+<option>Resolved</option>
+</select>
+
+<h4>Personal Information (Optional)</h4>
+
+<label>Name</label>
+<input type="text" placeholder="Optional">
+
+<label>Phone Number</label>
+<input type="tel" placeholder="Optional">
+
+<button type="submit">Submit Complaint</button>
+
+<p class="note">
+Note: Name and phone number are optional.
+</p>
+
+</div>
+
+<div class="form-box">
+
+<h3>🤝 Join as a Volunteer</h3>
+
+<label>Full Name</label>
+<input type="text">
+
+<label>Phone Number</label>
+<input type="tel">
+
+<label>Email Address</label>
+<input type="email">
+
+<label>Area / Location</label>
+<input type="text">
+
+<label>Skills</label>
+<input type="text" placeholder="Awareness, Cleanup, Photography, etc.">
+
+<label>Availability</label>
+<select>
+<option>Weekends</option>
+<option>Weekdays</option>
+<option>Anytime</option>
+</select>
+
+<button type="submit">Join Volunteer Team</button>
+
+</div>
+
+</div>
 
 <footer>
-    <p>© 2026 Pasumai Madurai. All Rights Reserved.</p>
+© 2026 Pasumai Madurai | Together for a Cleaner and Greener Madurai
 </footer>
 
 </body>
